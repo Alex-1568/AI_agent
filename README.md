@@ -1,2 +1,2 @@
-# Univible_AI
-Universal Flexible prompts AI Agent
+# Univible_Blend
+Universal Flexible Blend AI Agent
